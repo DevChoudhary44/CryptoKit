@@ -442,7 +442,41 @@
         .ai-elite-badge { display: inline-flex; align-items: center; gap: 4px; font-size: 9px; font-weight: 800; padding: 2px 7px; border-radius: 10px; margin-left: 6px; letter-spacing: 0.5px; vertical-align: middle; text-transform: uppercase; }
         html.premium-active .ai-elite-badge { background: rgba(255,255,255,0.25); color: #fff; }
         html.enterprise-active .ai-elite-badge { background: rgba(255,255,255,0.25); color: #fff; }
-    </style>
+    
+        /* CryptoKit account profile */
+        .ck-profile-trigger{display:none;align-items:center;gap:9px;height:38px;padding:0 12px;border:1px solid rgba(56,189,248,.35);border-radius:9px;background:rgba(14,165,233,.08);color:var(--text-primary,#fff);font:600 13px 'Space Grotesk',sans-serif;cursor:pointer;white-space:nowrap}
+        .ck-profile-trigger.is-visible{display:inline-flex}
+        .ck-profile-trigger .ck-profile-avatar{width:25px;height:25px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#2563eb,#0ea5e9);color:#fff;font-size:11px;font-weight:700}
+        [data-theme="hacker"] .ck-profile-trigger{border-color:rgba(0,255,65,.4);color:#00ff41;background:rgba(0,255,65,.06)}
+        .ck-profile-overlay{position:fixed;inset:0;z-index:100500;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.72);backdrop-filter:blur(8px)}
+        .ck-profile-overlay.open{display:flex}
+        .ck-profile-card{position:relative;width:min(100%,470px);padding:30px;border-radius:20px;background:#0b1220;border:1px solid rgba(56,189,248,.28);box-shadow:0 25px 90px rgba(0,0,0,.55);color:#e5eefb;font-family:'Inter',sans-serif;animation:ckProfileIn .22s ease-out}
+        @keyframes ckProfileIn{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+        [data-theme="hacker"] .ck-profile-card{background:#050b07;border-color:rgba(0,255,65,.35);box-shadow:0 0 35px rgba(0,255,65,.1)}
+        .ck-profile-close{position:absolute;right:17px;top:17px;width:35px;height:35px;border:1px solid rgba(255,255,255,.12);border-radius:10px;background:rgba(255,255,255,.05);color:#cbd5e1;cursor:pointer}
+        .ck-profile-heading{display:flex;align-items:center;gap:16px;margin-bottom:25px;padding-bottom:22px;border-bottom:1px solid rgba(148,163,184,.17)}
+        .ck-profile-large-avatar{width:64px;height:64px;flex:0 0 64px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(135deg,#1d4ed8,#06b6d4);font-size:23px;font-weight:700;color:white}
+        .ck-profile-eyebrow{font:600 10px 'JetBrains Mono',monospace;letter-spacing:1.7px;color:#38bdf8;margin-bottom:6px}
+        .ck-profile-name{font:700 22px 'Space Grotesk',sans-serif;color:#fff;overflow-wrap:anywhere}
+        .ck-profile-subtitle{font-size:12px;color:#94a3b8;margin-top:4px}
+        .ck-profile-fields{display:grid;gap:12px}
+        .ck-profile-field{padding:14px 15px;border:1px solid rgba(148,163,184,.15);border-radius:12px;background:rgba(148,163,184,.045)}
+        .ck-profile-field-label{display:flex;align-items:center;gap:8px;font:600 10px 'JetBrains Mono',monospace;letter-spacing:1px;text-transform:uppercase;color:#94a3b8;margin-bottom:8px}
+        .ck-profile-field-value{font-size:14px;font-weight:600;color:#e2e8f0;overflow-wrap:anywhere}
+        .ck-plan-value{display:flex;align-items:center;justify-content:space-between;gap:12px}
+        .ck-plan-pill{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:20px;background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.3);color:#4ade80;font:700 11px 'JetBrains Mono',monospace}
+        .ck-plan-pill.pro{background:rgba(245,158,11,.12);border-color:rgba(245,158,11,.35);color:#fbbf24}
+        .ck-plan-pill.quantum{background:rgba(168,85,247,.13);border-color:rgba(168,85,247,.35);color:#c4b5fd}
+        .ck-profile-note{font-size:11px;line-height:1.6;color:#8291a5;margin:18px 0 0}
+        .ck-profile-footer{display:flex;gap:10px;margin-top:22px}
+        .ck-profile-action{flex:1;min-height:42px;border-radius:10px;border:1px solid rgba(56,189,248,.35);background:rgba(14,165,233,.1);color:#7dd3fc;font:600 13px 'Space Grotesk',sans-serif;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer}
+        .ck-profile-action.logout{border-color:rgba(239,68,68,.35);background:rgba(239,68,68,.1);color:#fca5a5}
+        [data-theme="hacker"] .ck-profile-eyebrow{color:#00ff41}
+        [data-theme="hacker"] .ck-profile-action{color:#00ff41;border-color:rgba(0,255,65,.35);background:rgba(0,255,65,.07)}
+        @media(max-width:1100px){.ck-profile-trigger{display:none!important}}
+        @media(max-width:520px){.ck-profile-card{padding:25px 19px}.ck-profile-name{font-size:19px}.ck-profile-footer{flex-direction:column}}
+
+</style>
     <!-- ═══════════════════════════════════════════════════════════════════
          ★ QUANTUM ELITE — DARK THEME  (replaces the Matrix-rain "Elite Mode")
          ═══════════════════════════════════════════════════════════════════ -->
@@ -1824,6 +1858,12 @@ html[data-theme="hacker"] ::-webkit-scrollbar-thumb:hover {
                 </div>
             </div>
 
+            <button class="ck-profile-trigger" id="ckProfileTrigger" type="button" onclick="openCryptoKitProfile();" aria-label="Open your profile">
+                <span class="ck-profile-avatar" id="ckNavAvatar">U</span>
+                <span>My Profile</span>
+                <i class="fas fa-chevron-down" style="font-size:10px;"></i>
+            </button>
+
             <button class="btn-nav-auth" id="navAuthBtn" onclick="handleAuthToggle();">
                 <i class="fas fa-user"></i> Login
             </button>
@@ -1841,6 +1881,43 @@ html[data-theme="hacker"] ::-webkit-scrollbar-thumb:hover {
         </div>
 
     </nav>
+
+    <!-- CryptoKit Profile Modal -->
+    <div class="ck-profile-overlay" id="ckProfileOverlay" role="dialog" aria-modal="true" aria-labelledby="ckProfileTitle" onclick="if(event.target===this)closeCryptoKitProfile();">
+        <section class="ck-profile-card">
+            <button class="ck-profile-close" type="button" onclick="closeCryptoKitProfile();" aria-label="Close profile"><i class="fas fa-times"></i></button>
+            <div class="ck-profile-heading">
+                <div class="ck-profile-large-avatar" id="ckProfileAvatar">U</div>
+                <div>
+                    <div class="ck-profile-eyebrow">CRYPTOKIT ACCOUNT</div>
+                    <div class="ck-profile-name" id="ckProfileTitle">Your Profile</div>
+                    <div class="ck-profile-subtitle">Account overview and subscription</div>
+                </div>
+            </div>
+            <div class="ck-profile-fields">
+                <div class="ck-profile-field">
+                    <div class="ck-profile-field-label"><i class="fas fa-user"></i> Full name</div>
+                    <div class="ck-profile-field-value" id="ckProfileName">Not available</div>
+                </div>
+                <div class="ck-profile-field">
+                    <div class="ck-profile-field-label"><i class="fas fa-envelope"></i> Email address</div>
+                    <div class="ck-profile-field-value" id="ckProfileEmail">Not available</div>
+                </div>
+                <div class="ck-profile-field">
+                    <div class="ck-profile-field-label"><i class="fas fa-crown"></i> Current plan</div>
+                    <div class="ck-plan-value">
+                        <span class="ck-profile-field-value" id="ckProfilePlanDescription">Your active subscription</span>
+                        <span class="ck-plan-pill" id="ckProfilePlan"><i class="fas fa-check-circle"></i> FREE</span>
+                    </div>
+                </div>
+            </div>
+            <p class="ck-profile-note">Your plan is read from the current CryptoKit subscription setting. Account details are shown from the profile information saved in this browser.</p>
+            <div class="ck-profile-footer">
+                <a href="pricing.html" class="ck-profile-action"><i class="fas fa-layer-group"></i> Manage Plan</a>
+                <button type="button" class="ck-profile-action logout" onclick="closeCryptoKitProfile();handleAuthToggle();"><i class="fas fa-right-from-bracket"></i> Logout</button>
+            </div>
+        </section>
+    </div>
 
     <div class="mobile-menu-overlay" id="mobileMenuOverlay"
          onclick="closeMobileMenu();"></div>
@@ -1913,6 +1990,7 @@ html[data-theme="hacker"] ::-webkit-scrollbar-thumb:hover {
         <div class="mobile-menu-body">
             <a href="pricing.html" id="mobilePremiumLink" onclick="closeMobileMenu();">👑 Go Premium</a>
             <a href="#" id="mobileAuthBtn" onclick="event.preventDefault();handleAuthToggle();">👤 Login</a>
+            <a href="#" id="mobileProfileLink" style="display:none;" onclick="event.preventDefault();closeMobileMenu();openCryptoKitProfile();"><i class="fas fa-user-circle" style="width:20px;"></i> My Profile</a>
 
             <div class="mobile-menu-divider">Navigation</div>
             <a href="#tools" onclick="closeMobileMenu();"><i class="fas fa-tools" style="width:20px;"></i> Tools</a>
@@ -3220,6 +3298,144 @@ Please visit on a <strong>desktop or laptop</strong>.</p>
 
     
 
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a4af795878cc867b',t:'MTc5MjA3NDEyNg=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a4af795878cc867b',t:'MTc5MjA3NDEyNg=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+<script>
+/* CryptoKit Profile: reads the active account and existing subscription tier. */
+(function () {
+    'use strict';
+    var PROFILE_KEY = 'cryptokit_profile';
+
+    function safeGet(key) {
+        try { return localStorage.getItem(key); } catch (e) { return null; }
+    }
+    function safeSet(key, value) {
+        try { localStorage.setItem(key, value); } catch (e) {}
+    }
+    function parseObject(value) {
+        if (!value) return null;
+        try { var parsed = JSON.parse(value); return parsed && typeof parsed === 'object' ? parsed : null; }
+        catch (e) { return null; }
+    }
+    function readExistingProfile() {
+        var saved = parseObject(safeGet(PROFILE_KEY)) || {};
+        /* Compatibility with common account/session objects used by auth providers. */
+        var candidateKeys = ['cryptokit_user', 'cryptokit_current_user', 'currentUser', 'user', 'authUser', 'supabase.auth.token'];
+        candidateKeys.forEach(function (key) {
+            var obj = parseObject(safeGet(key));
+            if (!obj) return;
+            var user = obj.user || obj.currentUser || obj;
+            if (user && typeof user === 'object') {
+                saved.name = saved.name || user.name || user.fullName || user.full_name || user.displayName || (user.user_metadata && (user.user_metadata.full_name || user.user_metadata.name));
+                saved.email = saved.email || user.email || (user.user && user.user.email);
+            }
+        });
+        return saved;
+    }
+    function getFormIdentity() {
+        var saved = readExistingProfile();
+        var signupName = document.getElementById('signupName');
+        var signupEmail = document.getElementById('signupEmail');
+        var loginEmail = document.getElementById('loginEmail');
+        var name = signupName && signupName.value.trim();
+        var signupMail = signupEmail && signupEmail.value.trim();
+        var loginMail = loginEmail && loginEmail.value.trim();
+
+        if (name && signupMail) {
+            saved.name = name;
+            saved.email = signupMail;
+        } else if (signupMail && !saved.email) {
+            saved.email = signupMail;
+        }
+        if (loginMail) saved.email = loginMail;
+        return saved;
+    }
+    function initials(name, email) {
+        var source = (name || '').trim();
+        if (source) {
+            var parts = source.split(/\s+/);
+            return (parts.length > 1 ? parts[0][0] + parts[parts.length - 1][0] : parts[0].slice(0, 2)).toUpperCase();
+        }
+        return (email || 'U').slice(0, 1).toUpperCase();
+    }
+    function getPlan() {
+        var tier = safeGet('cryptokit_premium_tier') || 'free';
+        if (tier === 'pro') return {name:'PRO CIPHER', label:'Pro Cipher', detail:'Advanced cryptography plan', css:'pro'};
+        if (tier === 'enterprise') return {name:'QUANTUM', label:'Quantum', detail:'Full Quantum plan', css:'quantum'};
+        return {name:'FREE', label:'Free', detail:'Free CryptoKit plan', css:''};
+    }
+    function refresh() {
+        var authed = false;
+        try { authed = sessionStorage.getItem('cryptokit_auth') === 'true' || localStorage.getItem('cryptokit_auth') === 'true'; } catch (e) {}
+        var trigger = document.getElementById('ckProfileTrigger');
+        var mobileLink = document.getElementById('mobileProfileLink');
+        if (trigger) trigger.classList.toggle('is-visible', authed);
+        if (mobileLink) mobileLink.style.display = authed ? 'flex' : 'none';
+        if (!authed) return;
+
+        var profile = getFormIdentity();
+        if (!profile.name && profile.email) {
+            profile.name = profile.email.split('@')[0].replace(/[._-]+/g, ' ').replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+        }
+        if (!profile.name) profile.name = 'CryptoKit User';
+        safeSet(PROFILE_KEY, JSON.stringify({name:profile.name, email:profile.email || ''}));
+
+        var initialsText = initials(profile.name, profile.email);
+        var plan = getPlan();
+        var navAvatar = document.getElementById('ckNavAvatar');
+        var avatar = document.getElementById('ckProfileAvatar');
+        var title = document.getElementById('ckProfileTitle');
+        var nameEl = document.getElementById('ckProfileName');
+        var emailEl = document.getElementById('ckProfileEmail');
+        var planEl = document.getElementById('ckProfilePlan');
+        var planDesc = document.getElementById('ckProfilePlanDescription');
+        if (navAvatar) navAvatar.textContent = initialsText;
+        if (avatar) avatar.textContent = initialsText;
+        if (title) title.textContent = profile.name;
+        if (nameEl) nameEl.textContent = profile.name;
+        if (emailEl) emailEl.textContent = profile.email || 'Email not available in this session';
+        if (planEl) {
+            planEl.className = 'ck-plan-pill' + (plan.css ? ' ' + plan.css : '');
+            planEl.innerHTML = '<i class="fas fa-check-circle"></i> ' + plan.name;
+        }
+        if (planDesc) planDesc.textContent = plan.detail;
+    }
+    window.openCryptoKitProfile = function () {
+        refresh();
+        var overlay = document.getElementById('ckProfileOverlay');
+        if (overlay) {
+            overlay.classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+    };
+    window.closeCryptoKitProfile = function () {
+        var overlay = document.getElementById('ckProfileOverlay');
+        if (overlay) overlay.classList.remove('open');
+        document.body.style.overflow = '';
+    };
+    window.CryptoKitProfile = {refresh:refresh};
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') closeCryptoKitProfile();
+    });
+    document.addEventListener('DOMContentLoaded', refresh);
+    window.addEventListener('focus', refresh);
+    window.addEventListener('storage', function (event) {
+        if (!event.key || event.key === PROFILE_KEY || event.key === 'cryptokit_premium_tier' || event.key === 'cryptokit_auth') refresh();
+    });
+    /* Update displayed account info after the existing auth flow completes. */
+    setInterval(function () {
+        var authed = false;
+        try { authed = sessionStorage.getItem('cryptokit_auth') === 'true' || localStorage.getItem('cryptokit_auth') === 'true'; } catch (e) {}
+        if (authed) refresh();
+        else {
+            var trigger = document.getElementById('ckProfileTrigger');
+            var mobileLink = document.getElementById('mobileProfileLink');
+            if (trigger) trigger.classList.remove('is-visible');
+            if (mobileLink) mobileLink.style.display = 'none';
+        }
+    }, 700);
+})();
+</script>
+
+</body>
 
 </html>

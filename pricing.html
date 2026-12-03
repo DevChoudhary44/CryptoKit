@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="normal">
+<html lang="en" data-theme="hacker">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -922,6 +922,75 @@
             color: #10b981;
             font-size: 14px;
         }
+    
+        :root {
+            --bg-primary:#05090d; --bg-secondary:#0b1218; --bg-tertiary:#101b23;
+            --text-primary:#e8fff0; --text-secondary:#a7b8b0; --text-muted:#71857b;
+            --border-color:rgba(57,255,20,.16); --border-hover:rgba(57,255,20,.42);
+            --accent:#39ff14; --accent-hover:#26d90b; --accent-light:rgba(57,255,20,.09);
+            --shadow-sm:0 2px 10px rgba(0,0,0,.25); --shadow-md:0 8px 24px rgba(0,0,0,.35);
+            --shadow-lg:0 12px 36px rgba(0,0,0,.45); --shadow-xl:0 18px 55px rgba(0,0,0,.55);
+        }
+        body { background:radial-gradient(ellipse at 50% -15%,rgba(0,170,255,.10),transparent 45%),var(--bg-primary); color:var(--text-primary); }
+        .navbar { background:rgba(5,9,13,.95); border-bottom-color:rgba(57,255,20,.18); }
+        .nav-logo-text { color:#39ff14; }
+        .nav-links a:hover,.nav-links a.active { color:#39ff14; }
+        .btn-nav-primary { background:#39ff14; color:#041006; }
+        .btn-nav-primary:hover { background:#72ff58; }
+        .hamburger span { background:#39ff14; }
+        .mobile-menu { background:#080e13; border-color:rgba(57,255,20,.18); }
+        .mobile-menu a:hover,.mobile-menu a.active { background:rgba(57,255,20,.08); color:#39ff14; }
+        .pricing-badge,.tier-pro .tier-badge { background:rgba(57,255,20,.08); color:#79ff63; border-color:rgba(57,255,20,.22); }
+        .pricing-title .highlight { background:linear-gradient(120deg,#39ff14,#38bdf8); -webkit-background-clip:text; background-clip:text; }
+        .pricing-card { background:linear-gradient(160deg,rgba(13,23,30,.98),rgba(7,13,18,.98)); border-color:rgba(57,255,20,.16); }
+        .pricing-card.tier-pro { border-color:rgba(57,255,20,.42); box-shadow:0 0 28px rgba(57,255,20,.07); }
+        .pricing-card.tier-pro::before { background:linear-gradient(90deg,#2563eb,#0ea5e9,#39ff14); }
+        .pricing-card.tier-quantum::before { background:linear-gradient(90deg,#0ea5e9,#39ff14,#a3ff8f); }
+        .tier-free .tier-badge { background:rgba(148,163,184,.10); color:#b5c2cc; }
+        .tier-quantum .tier-badge { background:rgba(57,255,20,.08); color:#a4ff91; border-color:rgba(57,255,20,.22); }
+        .plan-name,.comparison-header h2,.faq-header h2 { color:#e8fff0; }
+        .price-amount { color:#f0fff3; }
+        .price-period { color:#8ba095; }
+        .btn-plan-pro { background:linear-gradient(135deg,#39ff14,#16a34a); color:#031006; }
+        .btn-plan-pro:not(:disabled):hover { background:linear-gradient(135deg,#72ff58,#39ff14); }
+        .btn-plan-quantum { background:linear-gradient(135deg,#38bdf8,#39ff14); color:#031006; }
+        .btn-plan-quantum:not(:disabled):hover { background:linear-gradient(135deg,#7dd3fc,#72ff58); }
+        .btn-plan-free { background:#101b23; color:#c5d4cc; border-color:rgba(148,163,184,.2); }
+        .comparison-table { background:#0b1218; border-color:rgba(57,255,20,.18); }
+        .comparison-table thead th { background:#111d25; color:#e8fff0; border-color:rgba(57,255,20,.15); }
+        .comparison-table tbody td { border-color:rgba(57,255,20,.10); }
+        .comparison-table tbody td:first-child { color:#e8fff0; }
+        .comparison-table tbody tr:hover { background:rgba(57,255,20,.035); }
+        .faq-item { border-color:rgba(57,255,20,.16); }
+        .faq-question { background:#0b1218; color:#e8fff0; }
+        .faq-answer-inner { color:#a7b8b0; }
+        .pricing-footer { background:#080e13; border-color:rgba(57,255,20,.16); }
+        .pricing-footer a { color:#39ff14; }
+        .duration-intro { display:flex; align-items:center; justify-content:center; gap:14px; max-width:650px; margin:0 auto 28px; padding:16px 22px; border:1px solid rgba(57,255,20,.18); border-radius:14px; background:rgba(57,255,20,.045); color:#39ff14; }
+        .duration-intro strong { color:#e8fff0; font-size:15px; }
+        .duration-intro p { color:#91a69a; font-size:13px; margin-top:3px; }
+        .duration-select-wrap { margin:-12px 0 25px; }
+        .duration-select-wrap label { display:block; color:#a7b8b0; font-size:12px; font-weight:700; margin-bottom:8px; }
+        .duration-select-wrap select { width:100%; padding:12px 13px; color:#e8fff0; background:#101b23; border:1px solid rgba(57,255,20,.28); border-radius:9px; font:inherit; outline:none; }
+        .duration-select-wrap select:focus { border-color:#39ff14; box-shadow:0 0 0 3px rgba(57,255,20,.08); }
+        .duration-select-wrap option { background:#101b23; color:#e8fff0; }
+        .challenge-offers { display:flex; align-items:center; gap:22px; max-width:1060px; margin:0 auto 78px; padding:28px 32px; border:1px solid rgba(56,189,248,.26); border-radius:20px; background:linear-gradient(115deg,rgba(8,30,42,.95),rgba(9,20,25,.98)); position:relative; overflow:hidden; }
+        .challenge-offers-icon { width:58px; height:58px; flex:0 0 58px; display:grid; place-items:center; border-radius:16px; color:#38bdf8; background:rgba(56,189,248,.10); font-size:25px; }
+        .challenge-offers-copy { position:relative; z-index:1; }
+        .challenge-kicker { color:#38bdf8; text-transform:uppercase; letter-spacing:1.2px; font:700 10px 'JetBrains Mono',monospace; }
+        .challenge-offers h2 { color:#e8fff0; font:700 24px 'Space Grotesk',sans-serif; margin:4px 0 5px; }
+        .challenge-offers p { color:#a7b8b0; font-size:14px; max-width:620px; }
+        .coming-soon { display:inline-flex; align-items:center; gap:7px; margin-top:12px; padding:6px 11px; color:#b9e9ff; background:rgba(56,189,248,.10); border:1px solid rgba(56,189,248,.22); border-radius:30px; font-size:11px; font-weight:800; letter-spacing:.5px; }
+        .challenge-offers-art { margin-left:auto; padding:8px 18px; color:rgba(57,255,20,.45); font-size:64px; }
+        .pricing-toast.toast-pro { background:linear-gradient(135deg,#39ff14,#16a34a); color:#031006; }
+        .pricing-toast.toast-quantum { background:linear-gradient(135deg,#38bdf8,#39ff14); color:#031006; }
+        .pricing-toast.toast-downgrade { background:#24313a; color:#e8fff0; }
+        @media(max-width:650px) {
+            .duration-intro { margin-left:18px; margin-right:18px; align-items:flex-start; }
+            .challenge-offers { margin:0 18px 60px; padding:22px; gap:14px; }
+            .challenge-offers-art { display:none; }
+        }
+
     </style>
 </head>
 <body>
@@ -1022,16 +1091,11 @@
         <p class="pricing-subtitle">From free community tools to quantum-grade cryptographic labs — pick the plan that matches your mission.</p>
     </section>
 
-    <!-- BILLING TOGGLE -->
-    <div class="billing-toggle-wrap">
-        <span class="billing-label active" id="monthlyLabel">Monthly</span>
-        <label class="billing-switch">
-            <input type="checkbox" id="billingToggle" onchange="toggleBilling()">
-            <span class="billing-slider"></span>
-        </label>
-        <span class="billing-label" id="yearlyLabel">Yearly <span class="save-badge">Save 20%</span></span>
+    <div class="duration-intro">
+        <i class="fas fa-calendar-check"></i>
+        <div><strong>Choose your subscription duration</strong>
+        <p>Select 1, 2 or 3 months. Longer plans include a small discount.</p></div>
     </div>
-
     <!-- TRUST STRIP -->
     <div class="trust-strip">
         <div class="trust-strip-item"><i class="fas fa-shield-halved"></i> Secure Payment</div>
@@ -1049,7 +1113,7 @@
             <h3 class="plan-name">Community</h3>
             <p class="plan-desc">Great for beginners and basic cryptographic operations.</p>
             <div class="price-wrap">
-                <span class="price-amount">$0</span>
+                <span class="price-amount">₹0</span>
                 <span class="price-period">/ forever</span>
             </div>
             <ul class="plan-features">
@@ -1073,8 +1137,16 @@
             <h3 class="plan-name">Pro Cipher</h3>
             <p class="plan-desc">For security architects, developers & advanced users.</p>
             <div class="price-wrap">
-                <span class="price-amount" id="proPrice">$9</span>
-                <span class="price-period" id="proPeriod">/ month</span>
+                <span class="price-amount" id="proPrice">₹19</span>
+                <span class="price-period" id="proPeriod">/ 1 month</span>
+            </div>
+            <div class="duration-select-wrap">
+                <label for="proDuration">Subscription duration</label>
+                <select id="proDuration" onchange="updateDisplayedPrice('pro')">
+                    <option value="1">1 month — ₹19</option>
+                    <option value="2">2 months — ₹35 (Save ₹3)</option>
+                    <option value="3">3 months — ₹49 (Save ₹8)</option>
+                </select>
             </div>
             <ul class="plan-features">
                 <li><i class="fas fa-check"></i> <strong>All Community features</strong></li>
@@ -1098,8 +1170,16 @@
             <h3 class="plan-name">Quantum Elite</h3>
             <p class="plan-desc">Next-generation post-quantum security and full lab access.</p>
             <div class="price-wrap">
-                <span class="price-amount" id="quantumPrice">$29</span>
-                <span class="price-period" id="quantumPeriod">/ month</span>
+                <span class="price-amount" id="quantumPrice">₹49</span>
+                <span class="price-period" id="quantumPeriod">/ 1 month</span>
+            </div>
+            <div class="duration-select-wrap">
+                <label for="quantumDuration">Subscription duration</label>
+                <select id="quantumDuration" onchange="updateDisplayedPrice('enterprise')">
+                    <option value="1">1 month — ₹49</option>
+                    <option value="2">2 months — ₹89 (Save ₹9)</option>
+                    <option value="3">3 months — ₹129 (Save ₹18)</option>
+                </select>
             </div>
             <ul class="plan-features">
                 <li><i class="fas fa-check"></i> <strong>Everything in Pro Cipher</strong></li>
@@ -1116,6 +1196,18 @@
         </div>
 
     </div>
+
+
+    <section class="challenge-offers" aria-labelledby="challengeOffersTitle">
+        <div class="challenge-offers-icon"><i class="fas fa-trophy"></i></div>
+        <div class="challenge-offers-copy">
+            <span class="challenge-kicker">A little extra for the community</span>
+            <h2 id="challengeOffersTitle">Challenge Offers</h2>
+            <p>Future rewards may include challenge-completion coupons, limited-time deals, festival discounts and special upgrade offers.</p>
+            <span class="coming-soon"><i class="fas fa-hourglass-half"></i> Coming Soon</span>
+        </div>
+        <div class="challenge-offers-art" aria-hidden="true"><i class="fas fa-gift"></i></div>
+    </section>
 
     <!-- COMPARISON TABLE -->
     <section class="comparison-section">
@@ -1230,15 +1322,15 @@
 
         <div class="faq-item">
             <button class="faq-question" onclick="toggleFaq(this)">Can I try premium features before purchasing? <i class="fas fa-chevron-down"></i></button>
-            <div class="faq-answer"><div class="faq-answer-inner">Yes! Our pricing page simulates a real upgrade experience. You can preview all premium tool cards on the main page — they just remain locked until you upgrade.</div></div>
+            <div class="faq-answer"><div class="faq-answer-inner">Choose a plan and a 1, 2 or 3-month duration. Premium access is activated only after payment verification.</div></div>
         </div>
         <div class="faq-item">
             <button class="faq-question" onclick="toggleFaq(this)">Is any real payment processed? <i class="fas fa-chevron-down"></i></button>
-            <div class="faq-answer"><div class="faq-answer-inner">No. CryptoKit is a frontend demo project. The payment form is simulated — no real card data is processed or stored anywhere. Your upgrade state is saved in localStorage.</div></div>
+            <div class="faq-answer"><div class="faq-answer-inner">Payments are processed through Razorpay Checkout. UPI, cards and other methods are shown according to your Razorpay account configuration. CryptoKit does not collect card details directly on this page.</div></div>
         </div>
         <div class="faq-item">
             <button class="faq-question" onclick="toggleFaq(this)">Can I downgrade back to the free plan? <i class="fas fa-chevron-down"></i></button>
-            <div class="faq-answer"><div class="faq-answer-inner">Absolutely. You can click "Downgrade" on this pricing page, or clear your browser's localStorage. All tools will revert to locked state on the main page.</div></div>
+            <div class="faq-answer"><div class="faq-answer-inner">You can switch back to the Community plan from this pricing page. Paid access validity should be enforced by the CryptoKit account system.</div></div>
         </div>
         <div class="faq-item">
             <button class="faq-question" onclick="toggleFaq(this)">What's the difference between Pro and Quantum? <i class="fas fa-chevron-down"></i></button>
@@ -1255,311 +1347,196 @@
         <p>&copy; 2026 CryptoKit. MIT License. <a href="index.html">Back to Home</a> · <a href="team.html">Team</a> · <a href="index.html#feedback">Feedback</a></p>
     </footer>
 
-    <!-- PAYMENT MODAL -->
-    <div class="modal-overlay" id="paymentModal">
-        <div class="modal-box">
-            <div class="modal-header">
-                <div class="tier-badge" id="modalBadge">⚡ Pro Cipher</div>
-                <button class="modal-close" onclick="closePaymentModal()"><i class="fas fa-times"></i></button>
-            </div>
-            <h3 class="modal-title">Activate <span id="modalPlanName" style="background: linear-gradient(135deg, #6366f1, #06b6d4); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Premium Access</span></h3>
-            <p class="modal-subtitle">Simulate your upgrade to unlock premium tools. No real charges.</p>
-
-            <form id="paymentForm" onsubmit="handlePaymentSubmit(event)">
-                <div class="form-field">
-                    <label class="form-label">Cardholder Name</label>
-                    <div class="form-input-wrap">
-                        <i class="fas fa-user"></i>
-                        <input type="text" class="form-input" id="cardName" placeholder="Satoshi Nakamoto" required>
-                    </div>
-                </div>
-                <div class="form-field">
-                    <label class="form-label">Card Number</label>
-                    <div class="form-input-wrap">
-                        <i class="fas fa-credit-card"></i>
-                        <input type="text" class="form-input" id="cardNumber" placeholder="4111 2222 3333 4444" maxlength="19" required oninput="formatCardNumber(this)">
-                    </div>
-                </div>
-                <div class="form-row">
-                    <div class="form-field">
-                        <label class="form-label">Expiry</label>
-                        <div class="form-input-wrap">
-                            <i class="fas fa-calendar-alt"></i>
-                            <input type="text" class="form-input" id="cardExpiry" placeholder="MM/YY" maxlength="5" required oninput="formatExpiry(this)">
-                        </div>
-                    </div>
-                    <div class="form-field">
-                        <label class="form-label">CVV</label>
-                        <div class="form-input-wrap">
-                            <i class="fas fa-shield-halved"></i>
-                            <input type="password" class="form-input" id="cardCvv" placeholder="123" maxlength="4" required>
-                        </div>
-                    </div>
-                </div>
-                <button type="submit" class="btn-submit" id="modalSubmitBtn">
-                    Confirm & Pay <span id="modalPrice">$9.00</span>
-                </button>
-            </form>
-            <p class="modal-note"><i class="fas fa-info-circle"></i> This is a simulated checkout. No real payment is processed.</p>
-        </div>
-    </div>
+    <!-- Razorpay-hosted checkout -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
 
     <!-- SCRIPTS -->
     <script>
-        /* ═══════════════════════════════════
-           STATE
-        ═══════════════════════════════════ */
-        var activeTier = null; // 'pro' | 'enterprise' | null
-        var pendingTier = null;
+        var activeTier = null;
+        var PLAN_PRICES = {
+            pro: { 1: 19, 2: 35, 3: 49 },
+            enterprise: { 1: 49, 2: 89, 3: 129 }
+        };
 
-        /* ═══════════════════════════════════
-           MOBILE MENU
-        ═══════════════════════════════════ */
         function toggleMobileMenu() {
-            var menu = document.getElementById('mobileMenu');
-            var burger = document.getElementById('hamburger');
-            menu.classList.toggle('active');
-            burger.classList.toggle('active');
+            document.getElementById('mobileMenu').classList.toggle('active');
+            document.getElementById('hamburger').classList.toggle('active');
         }
 
-        /* ═══════════════════════════════════
-           BILLING TOGGLE
-        ═══════════════════════════════════ */
-        function toggleBilling() {
-            var isYearly = document.getElementById('billingToggle').checked;
-            var ml = document.getElementById('monthlyLabel');
-            var yl = document.getElementById('yearlyLabel');
-            var pp = document.getElementById('proPrice');
-            var ppd = document.getElementById('proPeriod');
-            var qp = document.getElementById('quantumPrice');
-            var qpd = document.getElementById('quantumPeriod');
+        function getSelectedMonths(tier) {
+            var select = document.getElementById(tier === 'pro' ? 'proDuration' : 'quantumDuration');
+            return select ? Number(select.value) : 1;
+        }
 
-            pp.style.opacity = '0'; qp.style.opacity = '0';
+        function updateDisplayedPrice(tier) {
+            var months = getSelectedMonths(tier);
+            var amount = PLAN_PRICES[tier][months];
+            var prefix = tier === 'pro' ? 'pro' : 'quantum';
+            document.getElementById(prefix + 'Price').textContent = '₹' + amount;
+            document.getElementById(prefix + 'Period').textContent =
+                '/ ' + months + (months === 1 ? ' month' : ' months');
+        }
 
-            if (isYearly) {
-                ml.classList.remove('active');
-                yl.classList.add('active');
-                setTimeout(function() {
-                    pp.textContent = '$7'; ppd.textContent = '/ month (billed yearly)';
-                    qp.textContent = '$23'; qpd.textContent = '/ month (billed yearly)';
-                    pp.style.opacity = '1'; qp.style.opacity = '1';
-                }, 200);
-            } else {
-                ml.classList.add('active');
-                yl.classList.remove('active');
-                setTimeout(function() {
-                    pp.textContent = '$9'; ppd.textContent = '/ month';
-                    qp.textContent = '$29'; qpd.textContent = '/ month';
-                    pp.style.opacity = '1'; qp.style.opacity = '1';
-                }, 200);
+        function showToastMessage(message, type) {
+            var toast = document.getElementById('pricingToast');
+            toast.className = 'pricing-toast ' + (type || 'toast-pro') + ' show';
+            toast.textContent = message;
+            setTimeout(function () { toast.classList.remove('show'); }, 4500);
+        }
+
+        async function openPaymentModal(tier) {
+            var months = getSelectedMonths(tier);
+            var planName = tier === 'pro' ? 'Pro Cipher' : 'Quantum Elite';
+            var button = document.getElementById(tier === 'pro' ? 'btnPro' : 'btnQuantum');
+            var originalHTML = button.innerHTML;
+
+            if (typeof Razorpay === 'undefined') {
+                showToastMessage('Razorpay Checkout did not load. Refresh and try again.', 'toast-downgrade');
+                return;
+            }
+
+            button.disabled = true;
+            button.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Preparing checkout...';
+
+            try {
+                var orderRes = await fetch('/api/payments/create-order', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ tier: tier, months: months })
+                });
+                var order = await orderRes.json();
+                if (!orderRes.ok || !order.orderId || !order.keyId) {
+                    throw new Error(order.error || 'Unable to create payment order.');
+                }
+
+                var checkout = new Razorpay({
+                    key: order.keyId,
+                    amount: order.amount,
+                    currency: 'INR',
+                    name: 'CryptoKit',
+                    description: planName + ' — ' + months + (months === 1 ? ' month' : ' months'),
+                    order_id: order.orderId,
+                    theme: { color: '#39ff14' },
+                    method: { upi: true, card: true, netbanking: true, wallet: true },
+                    handler: async function (payment) {
+                        try {
+                            var verifyRes = await fetch('/api/payments/verify-payment', {
+                                method: 'POST',
+                                headers: { 'Content-Type': 'application/json' },
+                                body: JSON.stringify({
+                                    tier: tier,
+                                    months: months,
+                                    razorpay_order_id: payment.razorpay_order_id,
+                                    razorpay_payment_id: payment.razorpay_payment_id,
+                                    razorpay_signature: payment.razorpay_signature
+                                })
+                            });
+                            var result = await verifyRes.json();
+                            if (!verifyRes.ok || !result.verified) {
+                                throw new Error(result.error || 'Payment verification failed.');
+                            }
+
+                            // Compatibility with the current CryptoKit frontend's tier flag.
+                            // For tamper-resistant access, store entitlements against the logged-in
+                            // user in the backend database and check them on protected APIs.
+                            localStorage.setItem('cryptokit_premium_tier', tier);
+                            localStorage.setItem('cryptokit_plan_months', String(months));
+                            localStorage.setItem('cryptokit_payment_verified', 'true');
+                            localStorage.setItem('cryptokit_last_payment_id', payment.razorpay_payment_id);
+                            activeTier = tier;
+                            updateButtonStates();
+                            showToastMessage('Payment verified! ' + planName + ' activated.', tier === 'pro' ? 'toast-pro' : 'toast-quantum');
+                        } catch (err) {
+                            showToastMessage(err.message || 'Payment verification failed.', 'toast-downgrade');
+                        }
+                    },
+                    modal: {
+                        ondismiss: function () {
+                            showToastMessage('Checkout closed. No plan was activated.', 'toast-downgrade');
+                        }
+                    }
+                });
+
+                checkout.on('payment.failed', function (response) {
+                    var message = response.error && response.error.description
+                        ? response.error.description : 'Payment was not completed.';
+                    showToastMessage(message, 'toast-downgrade');
+                });
+                checkout.open();
+            } catch (err) {
+                showToastMessage(err.message || 'Could not start checkout.', 'toast-downgrade');
+            } finally {
+                button.disabled = false;
+                button.innerHTML = originalHTML;
             }
         }
 
-        /* ═══════════════════════════════════
-           PAYMENT MODAL
-        ═══════════════════════════════════ */
-        function openPaymentModal(tier) {
-            pendingTier = tier;
-            var modal = document.getElementById('paymentModal');
-            var badge = document.getElementById('modalBadge');
-            var planName = document.getElementById('modalPlanName');
-            var price = document.getElementById('modalPrice');
-            var submitBtn = document.getElementById('modalSubmitBtn');
-
-            var isYearly = document.getElementById('billingToggle').checked;
-
-            if (tier === 'pro') {
-                badge.innerHTML = '⚡ Pro Cipher';
-                badge.style.background = 'rgba(99,102,241,0.08)';
-                badge.style.color = '#6366f1';
-                badge.style.border = '1px solid rgba(99,102,241,0.15)';
-                planName.textContent = 'Pro Cipher';
-                planName.style.background = 'linear-gradient(135deg, #6366f1, #06b6d4)';
-                planName.style.webkitBackgroundClip = 'text';
-                planName.style.webkitTextFillColor = 'transparent';
-                price.textContent = isYearly ? '$84.00/yr' : '$9.00';
-                submitBtn.className = 'btn-submit btn-submit-pro';
-            } else {
-                badge.innerHTML = '🌌 Quantum Elite';
-                badge.style.background = 'rgba(245,158,11,0.08)';
-                badge.style.color = '#d97706';
-                badge.style.border = '1px solid rgba(245,158,11,0.2)';
-                planName.textContent = 'Quantum Elite';
-                planName.style.background = 'linear-gradient(135deg, #f59e0b, #ef4444)';
-                planName.style.webkitBackgroundClip = 'text';
-                planName.style.webkitTextFillColor = 'transparent';
-                price.textContent = isYearly ? '$276.00/yr' : '$29.00';
-                submitBtn.className = 'btn-submit btn-submit-quantum';
-            }
-
-            modal.classList.add('show');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closePaymentModal() {
-            var modal = document.getElementById('paymentModal');
-            modal.classList.remove('show');
-            document.body.style.overflow = '';
-            pendingTier = null;
-        }
-
-        /* ═══════════════════════════════════
-           CARD INPUT FORMATTING
-        ═══════════════════════════════════ */
-        function formatCardNumber(input) {
-            var v = input.value.replace(/\s+/g, '').replace(/[^0-9]/gi, '');
-            var parts = v.match(/.{1,4}/g);
-            input.value = parts ? parts.join(' ') : v;
-        }
-        function formatExpiry(input) {
-            var v = input.value.replace(/\D/g, '');
-            input.value = v.length > 2 ? v.substring(0, 2) + '/' + v.substring(2, 4) : v;
-        }
-
-        /* ═══════════════════════════════════
-           HANDLE PAYMENT SUBMIT (SIMULATED)
-        ═══════════════════════════════════ */
-        function handlePaymentSubmit(e) {
-            e.preventDefault();
-
-            var btn = document.getElementById('modalSubmitBtn');
-            var origHTML = btn.innerHTML;
-            btn.disabled = true;
-            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
-
-            setTimeout(function() {
-                btn.innerHTML = '<i class="fas fa-circle-notch fa-spin"></i> Activating...';
-                setTimeout(function() {
-                    btn.disabled = false;
-                    btn.innerHTML = origHTML;
-
-                    // Save tier to localStorage
-                    localStorage.setItem('cryptokit_premium_tier', pendingTier);
-                    activeTier = pendingTier;
-
-                    closePaymentModal();
-                    document.getElementById('paymentForm').reset();
-                    updateButtonStates();
-                    showToast(pendingTier);
-                }, 1200);
-            }, 1500);
-        }
-
-        /* ═══════════════════════════════════
-           DOWNGRADE TO FREE
-        ═══════════════════════════════════ */
         function downgradeToFree() {
-            if (!confirm('Downgrade to the free Community plan? You will lose access to all premium tools on the main page.')) return;
-
-            localStorage.removeItem('cryptokit_premium_tier');
+            if (!confirm('Switch to the free Community plan?')) return;
+            ['cryptokit_premium_tier', 'cryptokit_plan_months', 'cryptokit_payment_verified', 'cryptokit_last_payment_id']
+                .forEach(function (key) { localStorage.removeItem(key); });
             activeTier = null;
             updateButtonStates();
-
-            var toast = document.getElementById('pricingToast');
-            toast.className = 'pricing-toast toast-downgrade show';
-            toast.textContent = '🔄 Downgraded to Community — Premium tools are now locked.';
-            setTimeout(function() { toast.classList.remove('show'); }, 4000);
+            showToastMessage('Switched to the Community plan.', 'toast-downgrade');
         }
 
-        /* ═══════════════════════════════════
-           UPDATE BUTTON STATES
-        ═══════════════════════════════════ */
         function updateButtonStates() {
-            var btnFree = document.getElementById('btnFree');
-            var btnPro = document.getElementById('btnPro');
-            var btnQuantum = document.getElementById('btnQuantum');
+            var free = document.getElementById('btnFree');
+            var pro = document.getElementById('btnPro');
+            var quantum = document.getElementById('btnQuantum');
 
-            // Reset all
-            btnFree.className = 'btn-plan btn-plan-free';
-            btnFree.disabled = true;
-            btnFree.textContent = 'Current Plan';
-            btnFree.onclick = null;
+            free.className = 'btn-plan btn-plan-free';
+            free.disabled = true;
+            free.textContent = 'Current Plan';
+            free.onclick = null;
 
-            btnPro.className = 'btn-plan btn-plan-pro';
-            btnPro.disabled = false;
-            btnPro.innerHTML = 'Upgrade to Pro <i class="fas fa-star"></i>';
-            btnPro.onclick = function() { openPaymentModal('pro'); };
+            pro.className = 'btn-plan btn-plan-pro';
+            pro.disabled = false;
+            pro.innerHTML = 'Upgrade to Pro <i class="fas fa-star"></i>';
+            pro.onclick = function () { openPaymentModal('pro'); };
 
-            btnQuantum.className = 'btn-plan btn-plan-quantum';
-            btnQuantum.disabled = false;
-            btnQuantum.innerHTML = 'Get Quantum <i class="fas fa-bolt"></i>';
-            btnQuantum.onclick = function() { openPaymentModal('enterprise'); };
+            quantum.className = 'btn-plan btn-plan-quantum';
+            quantum.disabled = false;
+            quantum.innerHTML = 'Get Quantum <i class="fas fa-bolt"></i>';
+            quantum.onclick = function () { openPaymentModal('enterprise'); };
 
+            if (activeTier === 'pro' || activeTier === 'enterprise') {
+                free.textContent = '⬇ Switch to Community';
+                free.disabled = false;
+                free.onclick = downgradeToFree;
+            }
             if (activeTier === 'pro') {
-                btnFree.textContent = '⬇ Downgrade';
-                btnFree.disabled = false;
-                btnFree.className = 'btn-plan btn-plan-free';
-                btnFree.onclick = function() { downgradeToFree(); };
-
-                btnPro.className = 'btn-plan plan-active';
-                btnPro.innerHTML = 'Plan Active <i class="fas fa-check-circle"></i>';
-                btnPro.disabled = true;
-                btnPro.onclick = null;
-
+                pro.className = 'btn-plan plan-active';
+                pro.innerHTML = 'Plan Active <i class="fas fa-check-circle"></i>';
+                pro.disabled = true;
+                pro.onclick = null;
             } else if (activeTier === 'enterprise') {
-                btnFree.textContent = '⬇ Downgrade';
-                btnFree.disabled = false;
-                btnFree.className = 'btn-plan btn-plan-free';
-                btnFree.onclick = function() { downgradeToFree(); };
-
-                btnPro.className = 'btn-plan plan-active';
-                btnPro.innerHTML = 'Included <i class="fas fa-check-circle"></i>';
-                btnPro.disabled = true;
-                btnPro.onclick = null;
-
-                btnQuantum.className = 'btn-plan plan-active';
-                btnQuantum.innerHTML = 'Plan Active <i class="fas fa-check-circle"></i>';
-                btnQuantum.disabled = true;
-                btnQuantum.onclick = null;
+                pro.className = 'btn-plan plan-active';
+                pro.innerHTML = 'Included <i class="fas fa-check-circle"></i>';
+                pro.disabled = true;
+                pro.onclick = null;
+                quantum.className = 'btn-plan plan-active';
+                quantum.innerHTML = 'Plan Active <i class="fas fa-check-circle"></i>';
+                quantum.disabled = true;
+                quantum.onclick = null;
             }
         }
 
-        /* ═══════════════════════════════════
-           TOAST
-        ═══════════════════════════════════ */
-        function showToast(tier) {
-            var toast = document.getElementById('pricingToast');
-            if (tier === 'pro') {
-                toast.className = 'pricing-toast toast-pro show';
-                toast.textContent = '⚡ Pro Cipher Activated — Premium tools unlocked!';
-            } else if (tier === 'enterprise') {
-                toast.className = 'pricing-toast toast-quantum show';
-                toast.textContent = '🌌 Quantum Elite Activated — All labs unlocked!';
-            }
-            setTimeout(function() { toast.classList.remove('show'); }, 4000);
+        function toggleFaq(button) {
+            var item = button.closest('.faq-item');
+            var open = item.classList.contains('open');
+            document.querySelectorAll('.faq-item.open').forEach(function (el) {
+                el.classList.remove('open');
+            });
+            if (!open) item.classList.add('open');
         }
 
-        /* ═══════════════════════════════════
-           FAQ TOGGLE
-        ═══════════════════════════════════ */
-        function toggleFaq(btn) {
-            var item = btn.closest('.faq-item');
-            var isOpen = item.classList.contains('open');
-            // Close all others
-            document.querySelectorAll('.faq-item.open').forEach(function(el) { el.classList.remove('open'); });
-            if (!isOpen) item.classList.add('open');
-        }
-
-        /* ═══════════════════════════════════
-           INIT ON LOAD
-        ═══════════════════════════════════ */
-        document.addEventListener('DOMContentLoaded', function() {
-            // Restore tier from localStorage
+        document.addEventListener('DOMContentLoaded', function () {
             var savedTier = localStorage.getItem('cryptokit_premium_tier');
-            if (savedTier === 'pro' || savedTier === 'enterprise') {
-                activeTier = savedTier;
-            }
+            if (savedTier === 'pro' || savedTier === 'enterprise') activeTier = savedTier;
             updateButtonStates();
-        });
-
-        // ESC to close modal
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape') closePaymentModal();
-        });
-
-        // Click outside modal to close
-        document.getElementById('paymentModal').addEventListener('click', function(e) {
-            if (e.target === this) closePaymentModal();
+            updateDisplayedPrice('pro');
+            updateDisplayedPrice('enterprise');
         });
     </script>
 
